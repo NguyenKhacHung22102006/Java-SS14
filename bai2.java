@@ -1,0 +1,28 @@
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Scanner;
+
+public class bai2 {
+    public static void main(String[] args) {
+
+        Map<String, String> danhMuc = new HashMap<>();
+
+        danhMuc.put("T01", "Paracetamol");
+        danhMuc.put("T02", "Ibuprofen");
+        danhMuc.put("T03", "Aspirin");
+        danhMuc.put("T04", "Amoxicillin");
+        danhMuc.put("T05", "Vitamin C");
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Nhập mã thuốc: ");
+        String maThuoc = sc.nextLine();
+
+        if (danhMuc.containsKey(maThuoc)) {
+            System.out.println("Tên thuốc: " + danhMuc.get(maThuoc));
+        } else {
+            System.out.println("Thuốc không tồn tại.");
+        }
+
+        sc.close();
+    }
+}
